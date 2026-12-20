@@ -38,4 +38,4 @@
 
 หากโปรแกรมนี้เป็นประโยชน์กับงานของคุณ สามารถสนับสนุนการพัฒนาฟรีแวร์ต่อได้ที่นี่ครับ:
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20yu--video-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/yuvideo)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/P0Z52BQEBZ)
